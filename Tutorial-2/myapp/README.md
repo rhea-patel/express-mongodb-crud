@@ -1,70 +1,36 @@
-# Getting Started with Create React App
+# Tutorial 2
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+In Tutorial 2, the objective was to establish and configure the repositories for the project, assignments, and tutorials. Furthermore, the task of generating a boilerplate code and deploying it on Netlify was successfully completed.
 
-## Available Scripts
+- _Date Created_: 24 May 2023
+- _Last Modification Date_: 24 May 2023
+- _Deployed URL of Boilerplate code_: <https://effulgent-moonbeam-7183ae.netlify.app/>
+- _Git URL (Tutorial)_: <https://git.cs.dal.ca/riyap/tutorials/-/tree/main/Tutorial-2>
+- _Git URL (Group Project)_: <https://git.cs.dal.ca/umehta/csci-5709-grp-08>
 
-In the project directory, you can run:
+## Authors
 
-### `npm start`
+- [Riya Patel](riya.patel@dal.ca) - _(Developer)_
+- [Roshil Ka Patel](rs622844@dal.ca) - _(Developer)_
+- [Vaidik Nimavat](vd386827@dal.ca) - _(Developer)_
+- [Himanshu Prajapati](himanshu@dal.ca) - _(Developer)_
+- [Umang Metha](umang@dal.ca) - _(Developer)_
+- [Kevin Panchal](kevin.panchal@dal.ca) - _(Developer)_
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Deployment
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+`npm run build`
+This command was responsible for the construction of the React application.
+The code was configured to enable automatic deployment from GitHub to Netlify. The following command was utilized to build the React application.
 
-### `npm test`
+## Built With
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- [React.js](https://react.dev/) - Web Library Used
 
-### `npm run build`
+## Sources Used
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- [Netlify](https://www.netlify.com/) - For deployment of application
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Acknowledgments
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- [How to deploy react application on netlify](https://www.bacancytechnology.com/blog/deploy-react-app-on-netlify-using-github)
